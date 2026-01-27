@@ -1,4 +1,4 @@
-# MindWell - Comprehensive Mental Health Platform
+# MINA - Comprehensive Mental Health Platform
 
 A fully integrated mental health application that combines AI-powered assessments, personalized chatbot support, and comprehensive user data tracking.
 
